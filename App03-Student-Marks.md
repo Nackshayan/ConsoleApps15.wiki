@@ -39,7 +39,16 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03 Test 04](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20CH%204.png)
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Enter 0 as Mark | mark = 0 | Mark for Aaron = 0 | Works as expected |  |
+| 02 | Enter 50 as Mark | mark = 50 | Mark for Jack = 50 | Works as expected |  |
+| 03 | Enter 100 as Mark | mark = 100 | Mark for Dave = 100 | Works as expected |  |
+| 04 | Invalid Mark (< 0) | mark = -5 | Error Message | Works as expected |  |
+| 05 | Invalid Mark (> 100) | mark = 200 | Error Message | Works as expected |  |
+| 06 | Invalid Mark (non-integer) | mark = 55% | Error Message | Works as expected |  |
+| 07 | Add 10 Students | Added using web app | Stored in database | Works as expected |  |
+| 08 | Edit Student | name = Sarah -> Sara<br>mark = 70 -> 75 | name = Sara<br>mark = 75 | Works as expected |  |
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
