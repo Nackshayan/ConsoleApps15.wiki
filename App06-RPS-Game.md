@@ -42,7 +42,16 @@ The application should:
 ![Class Diagram](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20classDiagram.png)
 ## Game Testing
 ### Screen Shots (20 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+#### Game Start enter Name
+![Test 1](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20Game%20Enter%20And%20Name.png)
+#### Win Game
+![Test 2](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20Win%20game.png)
+#### Lose Game
+![Test 3](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20Lose%20Game.png)
+#### Draw Game
+![Test 4](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20Draw%20Game.png)
+## Unit Test
+![Unit](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20Unit%20test.png)
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
