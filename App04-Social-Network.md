@@ -34,6 +34,20 @@ The user can:-
 ## Testing (18 marks)
 #### Post message
 ![Test 1](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Post%20Message.png)
+#### Post Photo
+![Test 2](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Post%20Photo.png)
+#### Remove post
+![Test 3](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Remove%20Post.png)
+#### Display all posts
+![Test 4](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Display%20all%20Posts.png)
+#### Display posts by author
+![Test 5](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Display%20post%20by%20author.png)
+#### Add comment to post
+![Test 6](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Comment%20Post.png)
+#### Like a post
+![Test 7](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Like%20Post.png)
+#### unlike a post
+![Test 8](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Unlike%20Post.png)
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
