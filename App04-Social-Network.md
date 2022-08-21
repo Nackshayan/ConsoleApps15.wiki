@@ -30,8 +30,7 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 ![Case Diagram](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Case%20Diagram.PNG)
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20Diagram.png)
 ## Testing (18 marks)
 *Just add a screen shot of the 9 features listed*
 ### Black Box Testing
