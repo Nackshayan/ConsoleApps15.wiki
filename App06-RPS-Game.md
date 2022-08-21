@@ -35,11 +35,11 @@ The application should:
 10. Two Human Player Version 
       
 ## Game Use Case Diagram (20 Marks)
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+![Case Diagram](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20Case%20Diagram.PNG)
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
-*This must be reverse engineered after coding is completed*
+![Class Diagram](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20classDiagram.png)
 ## Game Testing
 ### Screen Shots (20 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
