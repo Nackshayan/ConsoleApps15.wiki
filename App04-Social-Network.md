@@ -32,7 +32,7 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20Diagram.png)
 ## Testing (18 marks)
-## Post message
+# Post message
 ![Test 1](https://github.com/Nackshayan/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Post%20Message.png)
 ### Black Box Testing
 *NONE*
